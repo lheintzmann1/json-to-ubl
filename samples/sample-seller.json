@@ -1,0 +1,11 @@
+{
+  "name": "Ma Société SAS",
+  "siren": "987654321",
+  "vat": "FR98987654321",
+  "address": "1 avenue de l'Innovation",
+  "zipcode": "69001",
+  "city_name": "Lyon",
+  "country": 250,
+  "email": "facturation@masociete.fr",
+  "phone": "+33 4 00 00 00 00"
+}

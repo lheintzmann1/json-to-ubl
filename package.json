@@ -1,0 +1,31 @@
+{
+  "name": "json-to-ubl",
+  "version": "1.0.0",
+  "description": "Convert JSON invoice data to UBL Invoice 2.1 XML (EN 16931 / Factur-X compliant)",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "json-to-ubl": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "ubl",
+    "invoice",
+    "xml",
+    "en16931",
+    "factur-x",
+    "e-invoicing",
+    "b2b"
+  ],
+  "license": "MIT",
+  "files": [
+    "src/",
+    "bin/",
+    "README.md"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 42,
+  "number": "2025-042",
+  "date": "2025-05-01",
+  "due_date": "2025-05-31",
+  "vat_rate": 20,
+  "collectible": true,
+  "template": "default",
+  "client_endpoint": "FR12345678901",
+  "client_owner": 1,
+  "client_id": 7,
+  "client_displayname": "Acme Corporation",
+  "client_siren": "123456789",
+  "client_address": "12 rue de la Paix",
+  "client_zipcode": "75001",
+  "client_city": "paris",
+  "client_city_name": "Paris",
+  "client_country": 250,
+  "client_country_name": "France",
+  "notes": "Référence commande : CMD-2025-007",
+  "properties": {},
+  "lines": [
+    {
+      "description": "Développement web - lot 1",
+      "quantity": 10,
+      "unit_price": 150.00,
+      "line_total_tax_exclusive": 1500.00,
+      "vat_rate": 20,
+      "line_total_vat": 300.00
+    },
+    {
+      "description": "Maintenance mensuelle",
+      "quantity": 1,
+      "unit_price": 200.00,
+      "line_total_tax_exclusive": 200.00,
+      "vat_rate": 20,
+      "line_total_vat": 40.00
+    }
+  ]
+}
